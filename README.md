@@ -44,8 +44,8 @@ smart-retail-analytics/
 
 Clone the repo:
 
-git clone https://github.com/your-username/smart-retail-analytics.git
-cd smart-retail-analytics
+git clone https://github.com/pirates04/Multimodal-Object-Detection
+cd Multimodal-Object-Detection
 
 
 Install dependencies:
@@ -86,5 +86,6 @@ Pull requests are welcome! For major changes, open an issue first to discuss wha
 📜 License
 
 This project is licensed under the MIT License – free to use, modify, and distribute.
+
 
 Author - Shikhar Bhargava(pirates04)
